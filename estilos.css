@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+/* HERO */
+.hero {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.video-fondo {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+}
+
+.contenido {
+    position: relative;
+    color: white;
+    text-align: center;
+    top: 40%;
+}
+
+/* BOTONES */
+button {
+    background: linear-gradient(45deg, red, orange);
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: green;
+}
+
+/* NAV */
+nav {
+    background: black;
+    text-align: center;
+    padding: 10px;
+}
+
+/* SECCIONES */
+.seccion {
+    padding: 30px;
+    text-align: center;
+}
+
+.oculto {
+    display: none;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    margin: 10px;
+}
+
+.rojo {
+    background: red;
+    color: white;
+}
+.logo {
+    width: 120px;
+    margin-bottom: 10px;
+}
+.grande {
+    font-size: 20px;
+}

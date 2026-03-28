@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movilidad Segura CBTIS 63</title>
+<div class="contenido">
+
+    
+</div>
+    <link rel="stylesheet" href="estilos.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="hero">
+    <video autoplay muted loop class="video-fondo">
+        <source src="video.mp4" type="video/mp4">
+    </video>
+
+    <div class="contenido">
+        <h1>🏍️ Movilidad Segura</h1>
+        <p>Proyecto PAEC CBTIS 63</p>
+        <button onclick="mostrar('encuesta')">Participa</button>
+    </div>
+</header>
+
+<nav>
+    <button onclick="mostrar('inicio')">Inicio</button>
+    <button onclick="mostrar('entrevistas')">Entrevistas</button>
+    <button onclick="mostrar('noticias')">Noticias</button>
+    <button onclick="mostrar('multas')">Multas</button>
+    <button onclick="mostrar('transversalidad')">Transversalidad</button>
+    <button onclick="mostrar('juego')">Juego</button>
+    <button onclick="mostrar('encuesta')">Encuesta</button>
+</nav>
+
+<!-- INICIO -->
+<section id="inicio" class="seccion">
+    <h2>Problema en Huatabampo</h2>
+    <p>Uso irresponsable de motocicletas.</p>
+</section>
+
+<!-- ENTREVISTAS -->
+<section id="entrevistas" class="seccion oculto">
+    <h2>🎤 Entrevistas</h2>
+    <video controls width="80%">
+        <source src="entrevista.mp4">
+    </video>
+</section>
+
+<!-- NOTICIAS -->
+<section id="noticias" class="seccion oculto">
+    <h2>📰 Noticias</h2>
+    <a href="https://www.facebook.com/share/p/1B2QXiPaD6/" target="_blank">
+        <button>Ver noticia</button>
+    </a>
+</section>
+
+<!-- MULTAS -->
+<section id="multas" class="seccion oculto">
+    <h2>🚔 Multas</h2>
+    <ul>
+        <li>No casco</li>
+        <li>Sobrecupo</li>
+    </ul>
+</section>
+
+<!-- TRANSVERSALIDAD -->
+<section id="transversalidad" class="seccion oculto">
+    <h2>📚 Transversalidad</h2>
+    <p>Relación con materias</p>
+</section>
+
+<!-- JUEGO -->
+<section id="juego" class="seccion oculto">
+    <h2>🎮 Juego</h2>
+    <p id="pregunta"></p>
+    <button onclick="respuesta('bien')">✔</button>
+    <button onclick="respuesta('mal')">❌</button>
+    <h3 id="resultadoJuego"></h3>
+</section>
+
+<!-- ENCUESTA -->
+<section id="encuesta" class="seccion oculto">
+    <h2>📊 Encuesta</h2>
+    <form id="formulario">
+        <input type="text" id="nombre">
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<footer>
+    
+<p><strong>CBTIS 63</strong></p>
+<img src="logo.png" class="logo">
+
+</footer>
+
+</body>
+</html>
